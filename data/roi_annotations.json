@@ -1,0 +1,3563 @@
+{
+  "T001": {
+    "rgb_axis_endpoints": [
+      [
+        320.806778988689,
+        214.4
+      ],
+      [
+        320.2758305180221,
+        282.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 652,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.3746082466384,
+        220.1232683588256
+      ],
+      [
+        412.57198336144154,
+        268.2451058577203
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 640,
+    "roi_changed_pixels": 12,
+    "roi_IoU": 0.9815950920245399
+  },
+  "T002": {
+    "rgb_axis_endpoints": [
+      [
+        319.8282985839107,
+        213.4
+      ],
+      [
+        318.9869141516681,
+        280.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 161,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.6882281331715,
+        219.4098769312127
+      ],
+      [
+        411.6703975616292,
+        266.8173691373837
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 160,
+    "roi_changed_pixels": 3,
+    "roi_IoU": 0.9814814814814815
+  },
+  "T003": {
+    "rgb_axis_endpoints": [
+      [
+        318.77785051193655,
+        214.4
+      ],
+      [
+        317.88623423627524,
+        280.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 315,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.93832654014375,
+        220.11074160756877
+      ],
+      [
+        410.88971133946404,
+        266.8109710617397
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 313,
+    "roi_changed_pixels": 4,
+    "roi_IoU": 0.9873417721518988
+  },
+  "T004": {
+    "rgb_axis_endpoints": [
+      [
+        319.79594069927816,
+        215.4
+      ],
+      [
+        319.3446192650405,
+        280.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 78,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.6527570637892,
+        220.82441891256053
+      ],
+      [
+        411.9241063788407,
+        266.81944839555166
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 79,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9873417721518988
+  },
+  "T005": {
+    "rgb_axis_endpoints": [
+      [
+        319.8423052229789,
+        212.4
+      ],
+      [
+        320.64967403072336,
+        280.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 336,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.70442443117264,
+        218.70265433487165
+      ],
+      [
+        412.8497277625897,
+        266.8270342802039
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 336,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T006": {
+    "rgb_axis_endpoints": [
+      [
+        317.2489863461413,
+        212.4
+      ],
+      [
+        318.64723109409493,
+        282.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 673,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        410.86868013753485,
+        218.68661435065079
+      ],
+      [
+        411.4168079197267,
+        268.23565715820433
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 673,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T007": {
+    "rgb_axis_endpoints": [
+      [
+        318.2692564324884,
+        213.4
+      ],
+      [
+        318.7314634567687,
+        279.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 94,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.58459871545983,
+        219.4002426626604
+      ],
+      [
+        411.4955423338301,
+        266.1058153772201
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 94,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T008": {
+    "rgb_axis_endpoints": [
+      [
+        320.6211544804996,
+        213.4
+      ],
+      [
+        320.9130306967477,
+        279.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 141,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.2494718936972,
+        219.4147763775535
+      ],
+      [
+        413.0427970120346,
+        266.11850820491463
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 141,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T009": {
+    "rgb_axis_endpoints": [
+      [
+        318.9187083685784,
+        190.4
+      ],
+      [
+        319.8295833629966,
+        324.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2584,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.8386745071083,
+        203.06860643044428
+      ],
+      [
+        405.6396932741749,
+        298.062369171947
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2565,
+    "roi_changed_pixels": 19,
+    "roi_IoU": 0.9926470588235294
+  },
+  "T010": {
+    "rgb_axis_endpoints": [
+      [
+        321.43390281395165,
+        189.4
+      ],
+      [
+        321.89409497208226,
+        319.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 613,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.62481537784305,
+        202.37785827519738
+      ],
+      [
+        407.1377583270542,
+        294.51364797736323
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 603,
+    "roi_changed_pixels": 38,
+    "roi_IoU": 0.9393939393939394
+  },
+  "T011": {
+    "rgb_axis_endpoints": [
+      [
+        319.6914249499129,
+        190.4
+      ],
+      [
+        319.7477179548475,
+        320.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1250,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.3855014707428,
+        203.07348018535316
+      ],
+      [
+        405.60683612779303,
+        295.2136032621697
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1233,
+    "roi_changed_pixels": 39,
+    "roi_IoU": 0.9690721649484536
+  },
+  "T012": {
+    "rgb_axis_endpoints": [
+      [
+        318.9804252827832,
+        190.4
+      ],
+      [
+        319.66957786883074,
+        320.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 320,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.88234985308117,
+        203.06899569971225
+      ],
+      [
+        405.5513296729273,
+        295.2131661447027
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 304,
+    "roi_changed_pixels": 16,
+    "roi_IoU": 0.95
+  },
+  "T013": {
+    "rgb_axis_endpoints": [
+      [
+        318.56556938211526,
+        225.4
+      ],
+      [
+        318.1979271681147,
+        270.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 40,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.83552219052285,
+        227.91603056166622
+      ],
+      [
+        413.2911188496581,
+        259.73306085749795
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 40,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T014": {
+    "rgb_axis_endpoints": [
+      [
+        319.31298486592726,
+        224.4
+      ],
+      [
+        319.14950444870135,
+        271.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 297,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.3710275549531,
+        227.21287996299833
+      ],
+      [
+        413.95945390586877,
+        260.4482538382268
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 297,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T015": {
+    "rgb_axis_endpoints": [
+      [
+        320.32922168017285,
+        226.4
+      ],
+      [
+        319.96508866815515,
+        272.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 153,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.0779956543043,
+        228.63456750269245
+      ],
+      [
+        414.53139750927835,
+        261.16268113901657
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 154,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9935064935064936
+  },
+  "T016": {
+    "rgb_axis_endpoints": [
+      [
+        319.50438798223905,
+        226.4
+      ],
+      [
+        318.82863315741923,
+        272.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 78,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.49396202508456,
+        228.62952963760614
+      ],
+      [
+        413.72563352503283,
+        261.15602598208613
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 77,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9871794871794872
+  },
+  "T017": {
+    "rgb_axis_endpoints": [
+      [
+        322.7129280923698,
+        185.4
+      ],
+      [
+        322.9041738584567,
+        312.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1224,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        408.5547355550185,
+        199.55992153630692
+      ],
+      [
+        407.8990159703975,
+        289.5367691588314
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1234,
+    "roi_changed_pixels": 16,
+    "roi_IoU": 0.9870654810024252
+  },
+  "T018": {
+    "rgb_axis_endpoints": [
+      [
+        320.3972938121317,
+        185.4
+      ],
+      [
+        320.7639508652726,
+        312.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 325,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.9163316263033,
+        199.5452535957485
+      ],
+      [
+        406.379124705657,
+        289.5247024239703
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 316,
+    "roi_changed_pixels": 9,
+    "roi_IoU": 0.9723076923076923
+  },
+  "T019": {
+    "rgb_axis_endpoints": [
+      [
+        317.53848012352046,
+        184.4
+      ],
+      [
+        317.95636078112955,
+        313.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 615,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        404.899843833379,
+        198.82071582752081
+      ],
+      [
+        404.37886090674704,
+        290.22056614158106
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 621,
+    "roi_changed_pixels": 20,
+    "roi_IoU": 0.9681528662420382
+  },
+  "T020": {
+    "rgb_axis_endpoints": [
+      [
+        315.00892857142856,
+        184.40909090909088
+      ],
+      [
+        315.48295454545456,
+        317.1363636363636
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2554,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        403.10992830888506,
+        198.8110997631434
+      ],
+      [
+        402.59756659613487,
+        292.93738615772526
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2495,
+    "roi_changed_pixels": 61,
+    "roi_IoU": 0.9761252446183953
+  },
+  "T021": {
+    "rgb_axis_endpoints": [
+      [
+        323.91903813146035,
+        173.4
+      ],
+      [
+        322.7586397920162,
+        301.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1228,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        409.4823333471681,
+        191.09353909087613
+      ],
+      [
+        407.8644985625299,
+        281.71034176516014
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1221,
+    "roi_changed_pixels": 27,
+    "roi_IoU": 0.9781906300484653
+  },
+  "T022": {
+    "rgb_axis_endpoints": [
+      [
+        317.61251390213243,
+        171.4
+      ],
+      [
+        316.21709849192234,
+        298.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 614,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.0343435777342,
+        189.64134665053786
+      ],
+      [
+        403.2394734287524,
+        279.53956544303026
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 610,
+    "roi_changed_pixels": 20,
+    "roi_IoU": 0.9678456591639871
+  },
+  "T023": {
+    "rgb_axis_endpoints": [
+      [
+        314.93568960256215,
+        171.4
+      ],
+      [
+        315.97904804033175,
+        303.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2538,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        403.1409941592255,
+        189.6241854796486
+      ],
+      [
+        403.0384956879833,
+        283.0942444583391
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2444,
+    "roi_changed_pixels": 94,
+    "roi_IoU": 0.9629629629629629
+  },
+  "T024": {
+    "rgb_axis_endpoints": [
+      [
+        319.5195292743943,
+        171.4
+      ],
+      [
+        318.3468347025347,
+        297.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 295,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.38314880928607,
+        189.65357211555173
+      ],
+      [
+        404.75775573048907,
+        278.8406678458357
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 298,
+    "roi_changed_pixels": 9,
+    "roi_IoU": 0.9700996677740864
+  },
+  "T025": {
+    "rgb_axis_endpoints": [
+      [
+        319.372438041255,
+        221.4
+      ],
+      [
+        319.4531894365072,
+        267.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 32,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.4320035614666,
+        225.09033184448913
+      ],
+      [
+        414.20000179276326,
+        257.6118482058981
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 33,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9696969696969697
+  },
+  "T026": {
+    "rgb_axis_endpoints": [
+      [
+        321.1132648662706,
+        220.4
+      ],
+      [
+        321.8957050488431,
+        267.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 159,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.6706889419556,
+        224.39346624035255
+      ],
+      [
+        415.9314943975022,
+        257.62621857872296
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 160,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.99375
+  },
+  "T027": {
+    "rgb_axis_endpoints": [
+      [
+        320.6972402597403,
+        219.96103896103892
+      ],
+      [
+        319.74918831168833,
+        266.88961038961037
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 303,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.3789240055279,
+        224.08033866367035
+      ],
+      [
+        414.41242455136546,
+        257.3224372281571
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 300,
+    "roi_changed_pixels": 3,
+    "roi_IoU": 0.9900990099009901
+  },
+  "T028": {
+    "rgb_axis_endpoints": [
+      [
+        320.5805779718606,
+        220.4
+      ],
+      [
+        320.8444244440394,
+        267.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 66,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.2935848693138,
+        224.39019530474732
+      ],
+      [
+        415.18625274728186,
+        257.6200335102283
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 66,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T029": {
+    "rgb_axis_endpoints": [
+      [
+        320.86948326632967,
+        223.4
+      ],
+      [
+        321.1371656799952,
+        268.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 128,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.4793215409747,
+        226.51473345330953
+      ],
+      [
+        415.3875013235243,
+        258.3312311405459
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 128,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T030": {
+    "rgb_axis_endpoints": [
+      [
+        319.6224811703482,
+        223.4
+      ],
+      [
+        319.57852723322287,
+        269.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 66,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.59644808833286,
+        226.5070966791423
+      ],
+      [
+        414.27624265453903,
+        259.03159463451107
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 66,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T031": {
+    "rgb_axis_endpoints": [
+      [
+        319.98193100757,
+        222.4
+      ],
+      [
+        320.0230802659656,
+        268.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 297,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.857220499443,
+        225.80166403848114
+      ],
+      [
+        414.5977050401955,
+        258.324682608623
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 297,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T032": {
+    "rgb_axis_endpoints": [
+      [
+        321.15073900045843,
+        223.4
+      ],
+      [
+        321.2361763225649,
+        268.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 48,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.6784472639423,
+        226.51645587249953
+      ],
+      [
+        415.45769116608665,
+        258.33181311394134
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 47,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9791666666666666
+  },
+  "T033": {
+    "rgb_axis_endpoints": [
+      [
+        320.6972402597403,
+        211.9025974025974
+      ],
+      [
+        320.6972402597403,
+        278.26623376623377
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 628,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.3127099291845,
+        218.35614226044243
+      ],
+      [
+        412.89625220898176,
+        265.3832620594274
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 627,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9984076433121019
+  },
+  "T034": {
+    "rgb_axis_endpoints": [
+      [
+        320.5763815968147,
+        211.4
+      ],
+      [
+        321.2555837862586,
+        278.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 143,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.2303103819853,
+        217.9999304598283
+      ],
+      [
+        413.2920206065753,
+        265.41048750738855
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 158,
+    "roi_changed_pixels": 15,
+    "roi_IoU": 0.9050632911392406
+  },
+  "T035": {
+    "rgb_axis_endpoints": [
+      [
+        319.5786637675907,
+        212.4
+      ],
+      [
+        320.5506452099239,
+        279.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 96,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.51780283588306,
+        218.70102371155767
+      ],
+      [
+        412.78578247699005,
+        266.1163997988104
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 96,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T036": {
+    "rgb_axis_endpoints": [
+      [
+        318.85156232325795,
+        212.4
+      ],
+      [
+        320.04461969262223,
+        279.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 335,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.0031117629004,
+        218.6965265510774
+      ],
+      [
+        412.42689168200013,
+        266.11345565581564
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 326,
+    "roi_changed_pixels": 9,
+    "roi_IoU": 0.9731343283582089
+  },
+  "T037": {
+    "rgb_axis_endpoints": [
+      [
+        321.91431035237207,
+        209.4
+      ],
+      [
+        321.0156332964063,
+        273.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 308,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.1898031313417,
+        216.59382215782358
+      ],
+      [
+        413.1532467368298,
+        261.8596340434438
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 306,
+    "roi_changed_pixels": 4,
+    "roi_IoU": 0.9870550161812298
+  },
+  "T038": {
+    "rgb_axis_endpoints": [
+      [
+        319.7169950105694,
+        208.4
+      ],
+      [
+        318.8915932398394,
+        276.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 165,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.64085403076217,
+        215.87305030146473
+      ],
+      [
+        411.62808852321746,
+        263.97679073693564
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 165,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.9879518072289156
+  },
+  "T039": {
+    "rgb_axis_endpoints": [
+      [
+        318.0831257084586,
+        208.4
+      ],
+      [
+        317.2427444576756,
+        278.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 685,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.4844206865065,
+        215.8629090021347
+      ],
+      [
+        410.4460114367473,
+        265.38711764462636
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 674,
+    "roi_changed_pixels": 11,
+    "roi_IoU": 0.983941605839416
+  },
+  "T040": {
+    "rgb_axis_endpoints": [
+      [
+        319.81861981613025,
+        211.4
+      ],
+      [
+        318.6689450369887,
+        279.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 86,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.6939398734442,
+        217.9952395992326
+      ],
+      [
+        411.45120097677415,
+        266.1054516250772
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 85,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9883720930232558
+  },
+  "T041": {
+    "rgb_axis_endpoints": [
+      [
+        321.7625696657369,
+        181.4
+      ],
+      [
+        319.0533640428854,
+        308.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 614,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.9072595118895,
+        196.72852577959833
+      ],
+      [
+        405.1896466914327,
+        286.66872108732
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 609,
+    "roi_changed_pixels": 23,
+    "roi_IoU": 0.9630818619582665
+  },
+  "T042": {
+    "rgb_axis_endpoints": [
+      [
+        320.68766744079215,
+        182.4
+      ],
+      [
+        318.6636278147552,
+        307.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 298,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.1405526896369,
+        197.42798199423018
+      ],
+      [
+        404.91923514202045,
+        285.95503220135845
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 297,
+    "roi_changed_pixels": 7,
+    "roi_IoU": 0.9767441860465116
+  },
+  "T043": {
+    "rgb_axis_endpoints": [
+      [
+        318.8850970636612,
+        182.4
+      ],
+      [
+        317.7945063289574,
+        307.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1217,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.86523723441974,
+        197.41653419427413
+      ],
+      [
+        404.3020780968425,
+        285.9501077334611
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1187,
+    "roi_changed_pixels": 40,
+    "roi_IoU": 0.967266775777414
+  },
+  "T044": {
+    "rgb_axis_endpoints": [
+      [
+        319.4800278148558,
+        182.4
+      ],
+      [
+        320.3243507212151,
+        311.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2457,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.28615377219353,
+        197.42031252872692
+      ],
+      [
+        406.073243540299,
+        288.81058463345425
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2366,
+    "roi_changed_pixels": 91,
+    "roi_IoU": 0.9629629629629629
+  },
+  "T045": {
+    "rgb_axis_endpoints": [
+      [
+        323.58061859872214,
+        185.4
+      ],
+      [
+        321.7267137297088,
+        326.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2733,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        409.16864574248876,
+        199.5654176157414
+      ],
+      [
+        406.9748741098067,
+        299.4973212780683
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2646,
+    "roi_changed_pixels": 87,
+    "roi_IoU": 0.9681668496158068
+  },
+  "T046": {
+    "rgb_axis_endpoints": [
+      [
+        319.30275057483266,
+        185.4
+      ],
+      [
+        316.5883366905584,
+        321.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 656,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.141877436543,
+        199.53832023345515
+      ],
+      [
+        403.356138193361,
+        295.90796192612845
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 653,
+    "roi_changed_pixels": 17,
+    "roi_IoU": 0.9743589743589743
+  },
+  "T047": {
+    "rgb_axis_endpoints": [
+      [
+        320.32017391640113,
+        186.4
+      ],
+      [
+        317.81861326945335,
+        320.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 331,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.8555012970046,
+        200.25121931041434
+      ],
+      [
+        404.2364850938089,
+        295.2028116456935
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 329,
+    "roi_changed_pixels": 10,
+    "roi_IoU": 0.9701492537313433
+  },
+  "T048": {
+    "rgb_axis_endpoints": [
+      [
+        316.75067429817915,
+        185.4
+      ],
+      [
+        314.9024125047697,
+        319.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1302,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        404.336079794303,
+        199.52215368745712
+      ],
+      [
+        402.1712892346551,
+        294.47449683975503
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1284,
+    "roi_changed_pixels": 34,
+    "roi_IoU": 0.9740458015267176
+  },
+  "T049": {
+    "rgb_axis_endpoints": [
+      [
+        323.7141780993233,
+        186.4
+      ],
+      [
+        327.8775404016202,
+        324.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2674,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        409.2569471887843,
+        200.27269933729568
+      ],
+      [
+        411.3568109916837,
+        298.10720850287976
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2588,
+    "roi_changed_pixels": 86,
+    "roi_IoU": 0.9678384442782348
+  },
+  "T050": {
+    "rgb_axis_endpoints": [
+      [
+        321.19743360695657,
+        186.4
+      ],
+      [
+        319.2061812970501,
+        320.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 651,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.47622355161144,
+        200.2567714366398
+      ],
+      [
+        405.22215659883256,
+        295.21057388222266
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 640,
+    "roi_changed_pixels": 23,
+    "roi_IoU": 0.9649923896499238
+  },
+  "T051": {
+    "rgb_axis_endpoints": [
+      [
+        321.8723972871876,
+        186.4
+      ],
+      [
+        320.07275154571244,
+        320.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1295,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.9538013997917,
+        200.26104319019126
+      ],
+      [
+        405.8377215167578,
+        295.2154215018075
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1276,
+    "roi_changed_pixels": 37,
+    "roi_IoU": 0.9716257668711656
+  },
+  "T052": {
+    "rgb_axis_endpoints": [
+      [
+        323.0094905715906,
+        187.4
+      ],
+      [
+        320.8877244197954,
+        321.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 330,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        408.7521434851453,
+        200.9747201340414
+      ],
+      [
+        406.4103252519491,
+        295.9319893853765
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 326,
+    "roi_changed_pixels": 12,
+    "roi_IoU": 0.9640718562874252
+  },
+  "T053": {
+    "rgb_axis_endpoints": [
+      [
+        320.47530804954624,
+        228.4
+      ],
+      [
+        319.7105366734759,
+        273.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 142,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.16888757432287,
+        230.05109199865836
+      ],
+      [
+        414.34461247877204,
+        261.8708798391401
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 142,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T054": {
+    "rgb_axis_endpoints": [
+      [
+        319.8123891284038,
+        229.4
+      ],
+      [
+        319.21507924006414,
+        274.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 38,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.693187110078,
+        230.75493171637467
+      ],
+      [
+        413.9870001458054,
+        262.5777144755929
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 38,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T055": {
+    "rgb_axis_endpoints": [
+      [
+        319.2748963063663,
+        221.4
+      ],
+      [
+        319.26011693019416,
+        266.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 279,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.36294733019713,
+        225.08973341322417
+      ],
+      [
+        414.06944256871736,
+        256.9012678515258
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 279,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T056": {
+    "rgb_axis_endpoints": [
+      [
+        320.3729305321337,
+        221.4
+      ],
+      [
+        319.62758859423826,
+        266.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 73,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.1403120181667,
+        225.09646994264375
+      ],
+      [
+        414.32993975445595,
+        256.903431907723
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 73,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T057": {
+    "rgb_axis_endpoints": [
+      [
+        321.0842344338141,
+        219.4
+      ],
+      [
+        321.15421821160686,
+        264.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 64,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.65639505723914,
+        223.68578323681587
+      ],
+      [
+        415.42468181227144,
+        255.49367784631409
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 64,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T058": {
+    "rgb_axis_endpoints": [
+      [
+        319.41219540272203,
+        219.4
+      ],
+      [
+        320.45364109492357,
+        264.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 143,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.4727346063894,
+        223.6755069341237
+      ],
+      [
+        414.9280890411932,
+        255.48954450925316
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 143,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T059": {
+    "rgb_axis_endpoints": [
+      [
+        317.78941809279166,
+        219.4
+      ],
+      [
+        320.6586709003824,
+        265.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 301,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.3239170450909,
+        223.66553313041206
+      ],
+      [
+        415.0671390638341,
+        256.2001084373607
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 298,
+    "roi_changed_pixels": 3,
+    "roi_IoU": 0.9900332225913622
+  },
+  "T060": {
+    "rgb_axis_endpoints": [
+      [
+        319.0293438761555,
+        219.4
+      ],
+      [
+        319.10360267910085,
+        264.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 32,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.20170406845943,
+        223.67315390133916
+      ],
+      [
+        413.9711204480623,
+        255.48157928305076
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 32,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T061": {
+    "rgb_axis_endpoints": [
+      [
+        318.770557227629,
+        209.4
+      ],
+      [
+        316.98118137225833,
+        274.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 314,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.96467837501524,
+        216.5743267365687
+      ],
+      [
+        410.2859520645928,
+        262.5458581165419
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 311,
+    "roi_changed_pixels": 5,
+    "roi_IoU": 0.9841269841269841
+  },
+  "T062": {
+    "rgb_axis_endpoints": [
+      [
+        319.58276367488656,
+        209.4
+      ],
+      [
+        317.55755535926914,
+        276.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 159,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.53956266167586,
+        216.57936358284414
+      ],
+      [
+        410.68199408944986,
+        263.969006794436
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 159,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.9875
+  },
+  "T063": {
+    "rgb_axis_endpoints": [
+      [
+        319.05178523462075,
+        212.4
+      ],
+      [
+        317.38190694412197,
+        279.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 79,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.1448435375778,
+        218.69776494546448
+      ],
+      [
+        410.5383559111319,
+        266.0979631454538
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 79,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.975
+  },
+  "T064": {
+    "rgb_axis_endpoints": [
+      [
+        320.3515625719548,
+        212.4
+      ],
+      [
+        319.19260228324896,
+        280.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 651,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.064905801493,
+        218.705804073924
+      ],
+      [
+        411.8162857639892,
+        266.81856475699084
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 642,
+    "roi_changed_pixels": 9,
+    "roi_IoU": 0.9861751152073732
+  },
+  "T065": {
+    "rgb_axis_endpoints": [
+      [
+        320.18169955559074,
+        210.4
+      ],
+      [
+        319.9481842921661,
+        277.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 168,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.95721488086303,
+        217.2902619966536
+      ],
+      [
+        412.3711020054087,
+        264.69289404914593
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 166,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.9880952380952381
+  },
+  "T066": {
+    "rgb_axis_endpoints": [
+      [
+        320.5678267393714,
+        211.4
+      ],
+      [
+        324.5110327502756,
+        278.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 653,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.2242549884032,
+        217.99987750201893
+      ],
+      [
+        415.6007349167972,
+        265.4294454001315
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 645,
+    "roi_changed_pixels": 8,
+    "roi_IoU": 0.9877488514548239
+  },
+  "T067": {
+    "rgb_axis_endpoints": [
+      [
+        319.8691195882708,
+        210.4
+      ],
+      [
+        319.9959580010925,
+        278.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 313,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.73596558469995,
+        217.28832528468638
+      ],
+      [
+        412.39868115731446,
+        265.4031518949279
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 313,
+    "roi_changed_pixels": 6,
+    "roi_IoU": 0.9810126582278481
+  },
+  "T068": {
+    "rgb_axis_endpoints": [
+      [
+        319.41291137877323,
+        211.4
+      ],
+      [
+        319.13786025329233,
+        278.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 73,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.40676247102925,
+        217.99272807195896
+      ],
+      [
+        411.79009918869394,
+        265.39815455435814
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 72,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9863013698630136
+  },
+  "T069": {
+    "rgb_axis_endpoints": [
+      [
+        319.46854475488146,
+        226.4
+      ],
+      [
+        318.7119277021337,
+        272.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 298,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.4685826135186,
+        228.62931071519304
+      ],
+      [
+        413.64288678031926,
+        261.15534254055444
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 298,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T070": {
+    "rgb_axis_endpoints": [
+      [
+        320.39307983194254,
+        225.4
+      ],
+      [
+        319.2028883502851,
+        271.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 78,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.12948479331965,
+        227.9272025824151
+      ],
+      [
+        413.99730292271107,
+        260.4485667524475
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 77,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9871794871794872
+  },
+  "T071": {
+    "rgb_axis_endpoints": [
+      [
+        319.99393679671624,
+        225.4
+      ],
+      [
+        319.0695699793297,
+        270.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 37,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.84687613538534,
+        227.92476255069903
+      ],
+      [
+        413.9090981897836,
+        259.73817490163594
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 37,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T072": {
+    "rgb_axis_endpoints": [
+      [
+        320.1574213778775,
+        223.4
+      ],
+      [
+        318.86362437015595,
+        269.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 151,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.97518617718606,
+        226.51037272877824
+      ],
+      [
+        413.7694086866312,
+        259.02739631374163
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 150,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9933774834437086
+  },
+  "T073": {
+    "rgb_axis_endpoints": [
+      [
+        319.23443108322874,
+        178.4
+      ],
+      [
+        325.5923572411285,
+        308.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2526,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.1375301044939,
+        194.59381310320154
+      ],
+      [
+        409.83277110827976,
+        286.70573266494637
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2446,
+    "roi_changed_pixels": 80,
+    "roi_IoU": 0.9683293745051464
+  },
+  "T074": {
+    "rgb_axis_endpoints": [
+      [
+        321.2355413932264,
+        178.4
+      ],
+      [
+        320.36710994984463,
+        304.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 310,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.55313757171075,
+        194.60656526559617
+      ],
+      [
+        406.1477609505344,
+        283.83051215213027
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 313,
+    "roi_changed_pixels": 9,
+    "roi_IoU": 0.9715189873417721
+  },
+  "T075": {
+    "rgb_axis_endpoints": [
+      [
+        317.23251544651777,
+        177.4
+      ],
+      [
+        316.0669006382531,
+        304.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 614,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        404.7276322082632,
+        193.87491193148344
+      ],
+      [
+        403.09447914815,
+        283.8060757781428
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 608,
+    "roi_changed_pixels": 22,
+    "roi_IoU": 0.9646302250803859
+  },
+  "T076": {
+    "rgb_axis_endpoints": [
+      [
+        319.467407197019,
+        178.4
+      ],
+      [
+        319.23614736040105,
+        305.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1230,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.3023422941961,
+        194.59529777452207
+      ],
+      [
+        405.33843310678355,
+        284.53544097406075
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1210,
+    "roi_changed_pixels": 38,
+    "roi_IoU": 0.9693301049233253
+  },
+  "T077": {
+    "rgb_axis_endpoints": [
+      [
+        321.5110236038314,
+        202.4
+      ],
+      [
+        320.7119674346221,
+        268.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 162,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.9480767261317,
+        211.64223129815326
+      ],
+      [
+        412.9693383166131,
+        258.30942421843145
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 160,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.9876543209876543
+  },
+  "T078": {
+    "rgb_axis_endpoints": [
+      [
+        318.86775939675834,
+        202.4
+      ],
+      [
+        324.25239346118667,
+        269.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 652,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.0775704357824,
+        211.62573856568102
+      ],
+      [
+        415.4732280957345,
+        259.0398211668475
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 643,
+    "roi_changed_pixels": 9,
+    "roi_IoU": 0.9861963190184049
+  },
+  "T079": {
+    "rgb_axis_endpoints": [
+      [
+        319.4859233508882,
+        202.4
+      ],
+      [
+        319.70401137907675,
+        268.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 312,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        412.5150213077844,
+        211.62959568192753
+      ],
+      [
+        412.25468906472855,
+        258.3034987620341
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 298,
+    "roi_changed_pixels": 14,
+    "roi_IoU": 0.9551282051282052
+  },
+  "T080": {
+    "rgb_axis_endpoints": [
+      [
+        321.31502709264277,
+        202.4
+      ],
+      [
+        320.5484441329111,
+        268.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 80,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.8093824732073,
+        211.64100839544466
+      ],
+      [
+        412.8533997135611,
+        258.30846292289334
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 80,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T081": {
+    "rgb_axis_endpoints": [
+      [
+        320.42895421436833,
+        216.4
+      ],
+      [
+        323.75022716869137,
+        261.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 293,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.2113273181815,
+        221.55947729509137
+      ],
+      [
+        417.28342658769526,
+        253.3812290834317
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 289,
+    "roi_changed_pixels": 4,
+    "roi_IoU": 0.9863481228668942
+  },
+  "T082": {
+    "rgb_axis_endpoints": [
+      [
+        319.3535328145866,
+        215.4
+      ],
+      [
+        319.3790505416052,
+        260.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 138,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.4563748258853,
+        220.84550013322018
+      ],
+      [
+        414.1916045714915,
+        252.646171410846
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 134,
+    "roi_changed_pixels": 4,
+    "roi_IoU": 0.9710144927536232
+  },
+  "T083": {
+    "rgb_axis_endpoints": [
+      [
+        319.7466014097625,
+        216.4
+      ],
+      [
+        319.9296325516854,
+        260.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 31,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.7283208774444,
+        221.55527237953018
+      ],
+      [
+        414.5818374372353,
+        252.64943194717384
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 31,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T084": {
+    "rgb_axis_endpoints": [
+      [
+        319.51774813542033,
+        215.4
+      ],
+      [
+        319.5739550067003,
+        260.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 64,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.57261319295475,
+        220.8465129975678
+      ],
+      [
+        414.3297462880692,
+        252.64732563470778
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 64,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T085": {
+    "rgb_axis_endpoints": [
+      [
+        320.36365944805874,
+        219.4
+      ],
+      [
+        319.9176407265892,
+        265.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 298,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.1462935441276,
+        223.6813546377622
+      ],
+      [
+        414.5418521700091,
+        256.1957404664079
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 297,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9966442953020134
+  },
+  "T086": {
+    "rgb_axis_endpoints": [
+      [
+        321.2689454441754,
+        219.4
+      ],
+      [
+        320.2802921524624,
+        265.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 150,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.78715269856764,
+        223.68691844843895
+      ],
+      [
+        414.79892215643855,
+        256.19787810632766
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 150,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.9867549668874173
+  },
+  "T087": {
+    "rgb_axis_endpoints": [
+      [
+        321.55409668299,
+        220.4
+      ],
+      [
+        321.1150086381021,
+        265.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 70,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.98276379178185,
+        224.39617312370873
+      ],
+      [
+        415.39061568992,
+        256.2027982750918
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 71,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9859154929577465
+  },
+  "T088": {
+    "rgb_axis_endpoints": [
+      [
+        320.750794815261,
+        220.4
+      ],
+      [
+        320.3992547878094,
+        265.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 32,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.4140865207253,
+        224.3912405152626
+      ],
+      [
+        414.8832499799045,
+        256.19857932596165
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 32,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T089": {
+    "rgb_axis_endpoints": [
+      [
+        319.6338833886167,
+        174.4
+      ],
+      [
+        320.41158174160864,
+        301.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 327,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.44520879349477,
+        191.77208259962563
+      ],
+      [
+        406.1982501670598,
+        281.6969662127051
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 343,
+    "roi_changed_pixels": 16,
+    "roi_IoU": 0.9533527696793003
+  },
+  "T090": {
+    "rgb_axis_endpoints": [
+      [
+        318.96381244484667,
+        173.4
+      ],
+      [
+        319.9547411427525,
+        301.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 630,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.9775286313348,
+        191.0618275437937
+      ],
+      [
+        405.87391776327877,
+        281.6943626842687
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 630,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T091": {
+    "rgb_axis_endpoints": [
+      [
+        318.6806654811775,
+        174.4
+      ],
+      [
+        321.539060284938,
+        306.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2566,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.7709587282111,
+        191.76598733174714
+      ],
+      [
+        406.9672811229507,
+        285.2598984729427
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2490,
+    "roi_changed_pixels": 76,
+    "roi_IoU": 0.970381917381138
+  },
+  "T092": {
+    "rgb_axis_endpoints": [
+      [
+        320.49003365847295,
+        174.4
+      ],
+      [
+        322.2470465207136,
+        300.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1230,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        407.0507902149727,
+        191.77755709814807
+      ],
+      [
+        407.5075740894174,
+        280.99625297577654
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1249,
+    "roi_changed_pixels": 19,
+    "roi_IoU": 0.9847878302642114
+  },
+  "T093": {
+    "rgb_axis_endpoints": [
+      [
+        316.4625859133206,
+        186.4
+      ],
+      [
+        317.94386127393557,
+        320.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 665,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        404.1258864585654,
+        200.22680393619913
+      ],
+      [
+        404.3254570456535,
+        295.2035123064422
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 649,
+    "roi_changed_pixels": 16,
+    "roi_IoU": 0.9759398496240601
+  },
+  "T094": {
+    "rgb_axis_endpoints": [
+      [
+        320.30083217456735,
+        186.4
+      ],
+      [
+        321.3946154185058,
+        326.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 2673,
+    "native_depth_width_px": 27.35546875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.841815571438,
+        200.25109689676594
+      ],
+      [
+        406.7389352762872,
+        299.4954745957096
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 2673,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T095": {
+    "rgb_axis_endpoints": [
+      [
+        319.450446000138,
+        186.4
+      ],
+      [
+        320.0590689379267,
+        320.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 285,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        406.2400997297796,
+        200.24571477572877
+      ],
+      [
+        405.82800219407505,
+        295.2153449614174
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 285,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T096": {
+    "rgb_axis_endpoints": [
+      [
+        318.22472148977573,
+        186.4
+      ],
+      [
+        319.1728388343447,
+        319.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 500.0,
+    "native_depth_roi_pixels": 1316,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        405.37278781996235,
+        200.23795699813274
+      ],
+      [
+        405.2048082996578,
+        294.49841035258305
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 1316,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T097": {
+    "rgb_axis_endpoints": [
+      [
+        320.9034619052936,
+        210.4
+      ],
+      [
+        321.26048194809385,
+        278.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 192,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.46808605454913,
+        217.2947339219115
+      ],
+      [
+        413.295494397791,
+        265.41051603225236
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 192,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T098": {
+    "rgb_axis_endpoints": [
+      [
+        320.60209208720426,
+        211.4
+      ],
+      [
+        321.0664190713267,
+        278.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 95,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.24850905998676,
+        218.00008961746315
+      ],
+      [
+        413.1578642095387,
+        265.40938588880607
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 95,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T099": {
+    "rgb_axis_endpoints": [
+      [
+        318.75256839333116,
+        211.4
+      ],
+      [
+        318.9566948984326,
+        276.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 320,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.9393401107609,
+        217.9886402015477
+      ],
+      [
+        411.67425784811076,
+        263.97717059264284
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 320,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T100": {
+    "rgb_axis_endpoints": [
+      [
+        318.6724543220293,
+        211.4
+      ],
+      [
+        319.66418523280083,
+        280.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 633,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.88263120306084,
+        217.988144250379
+      ],
+      [
+        412.1507630910797,
+        266.82130594952014
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 632,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9984202211690363
+  },
+  "T101": {
+    "rgb_axis_endpoints": [
+      [
+        320.2687775904731,
+        202.4
+      ],
+      [
+        320.02720684250096,
+        271.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 167,
+    "native_depth_width_px": 3.41943359375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.06901097746425,
+        211.63448035056592
+      ],
+      [
+        412.4649438744068,
+        260.43434610930956
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 164,
+    "roi_changed_pixels": 3,
+    "roi_IoU": 0.9820359281437125
+  },
+  "T102": {
+    "rgb_axis_endpoints": [
+      [
+        318.4113271642965,
+        203.4
+      ],
+      [
+        318.3072289469122,
+        271.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 672,
+    "native_depth_width_px": 13.677734375,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.7482610496984,
+        212.32979730353534
+      ],
+      [
+        411.24533834270005,
+        260.4242631019718
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 661,
+    "roi_changed_pixels": 11,
+    "roi_IoU": 0.9836309523809523
+  },
+  "T103": {
+    "rgb_axis_endpoints": [
+      [
+        318.5469819424367,
+        203.4
+      ],
+      [
+        318.6579347303528,
+        271.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 324,
+    "native_depth_width_px": 6.8388671875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        411.84426258154224,
+        212.3306430090126
+      ],
+      [
+        411.49402025486495,
+        260.4263190630838
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 327,
+    "roi_changed_pixels": 3,
+    "roi_IoU": 0.9908256880733946
+  },
+  "T104": {
+    "rgb_axis_endpoints": [
+      [
+        320.3107926867436,
+        203.4
+      ],
+      [
+        320.5373575020922,
+        270.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1000.0,
+    "native_depth_roi_pixels": 51,
+    "native_depth_width_px": 1.709716796875,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1000.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        413.0924749295309,
+        212.34163887542437
+      ],
+      [
+        412.83296419892906,
+        259.7276491428238
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 48,
+    "roi_changed_pixels": 3,
+    "roi_IoU": 0.9411764705882353
+  },
+  "T105": {
+    "rgb_axis_endpoints": [
+      [
+        320.3438929363262,
+        223.4
+      ],
+      [
+        318.91904542229435,
+        270.3
+      ]
+    ],
+    "diameter_mm": 8.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 79,
+    "native_depth_width_px": 2.2796223958333335,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.10720742789186,
+        226.5115147004548
+      ],
+      [
+        413.80237955526536,
+        259.73729175915554
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 80,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.9875
+  },
+  "T106": {
+    "rgb_axis_endpoints": [
+      [
+        321.5012932142486,
+        223.4
+      ],
+      [
+        319.9567144141482,
+        270.3
+      ]
+    ],
+    "diameter_mm": 32.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 300,
+    "native_depth_width_px": 9.118489583333334,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.9266342375078,
+        226.51860266699504
+      ],
+      [
+        414.5380590704845,
+        259.743379822733
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 298,
+    "roi_changed_pixels": 2,
+    "roi_IoU": 0.9933333333333333
+  },
+  "T107": {
+    "rgb_axis_endpoints": [
+      [
+        319.6780478523243,
+        224.4
+      ],
+      [
+        318.33967590260033,
+        269.3
+      ]
+    ],
+    "diameter_mm": 4.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 40,
+    "native_depth_width_px": 1.1398111979166667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        414.6295015831186,
+        227.2151136784935
+      ],
+      [
+        413.397949118677,
+        259.02431935655665
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 40,
+    "roi_changed_pixels": 0,
+    "roi_IoU": 1.0
+  },
+  "T108": {
+    "rgb_axis_endpoints": [
+      [
+        320.94497004634184,
+        224.4
+      ],
+      [
+        319.75258258503465,
+        269.3
+      ]
+    ],
+    "diameter_mm": 16.0,
+    "measured_Zo_mm": 1500.0,
+    "native_depth_roi_pixels": 143,
+    "native_depth_width_px": 4.559244791666667,
+    "reference_frame": 45,
+    "annotation_method": "RGB-assisted, human-confirmed",
+    "axis_depth_mm": 1500.0,
+    "geometry_reference": "camera_to_cylinder_axis; axis_to_background",
+    "native_depth_axis_endpoints": [
+      [
+        415.52650355774864,
+        227.22286551036677
+      ],
+      [
+        414.39963919236794,
+        259.0326167803822
+      ]
+    ],
+    "legacy_native_depth_roi_pixels": 142,
+    "roi_changed_pixels": 1,
+    "roi_IoU": 0.993006993006993
+  }
+}

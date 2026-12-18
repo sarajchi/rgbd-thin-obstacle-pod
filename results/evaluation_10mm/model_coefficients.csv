@@ -1,0 +1,4 @@
+Model,intercept,diameter_used_mm,measured_Zo_mm,delta_Z_mm,projected_width_px,disparity_difference_px
+Physical geometry,-2.6137864692222506,1.109723476361997e-17,-5.433876910699782e-19,-0.00586475980295156,,
+Projected width,-3.519969327340128,,,,0.03035171328594002,
+Geometry-aware,-3.4496923718681334,,,,0.035474432410718675,-0.028900435892486597

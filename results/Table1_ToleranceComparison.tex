@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\centering
+\caption{Comparative predictive performance at 10 and 50~mm depth tolerances}
+\label{tab:model_comparison}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{lccc}
+\hline
+\textbf{Model} & \textbf{Brier} & \textbf{Log Loss} & \textbf{ECE} \\
+\hline
+\multicolumn{4}{l}{\textit{$\varepsilon=10$~mm (predefined)}} \\
+Physical geometry & 0.0390 & 0.2332 & 0.0011 \\
+Projected width & 0.0378 & 0.2082 & 0.0007 \\
+Geometry-aware & 0.0384 & 0.2226 & 0.0021 \\
+Prevalence only & \textbf{0.0369} & \textbf{0.1780} & \textbf{0.0000} \\
+\hline
+\multicolumn{4}{l}{\textit{$\varepsilon=50$~mm (exploratory)}} \\
+Physical geometry & 0.2324 & 0.6626 & \textbf{0.0904} \\
+Projected width & 0.2406 & 0.6836 & 0.1147 \\
+Geometry-aware & \textbf{0.1984} & \textbf{0.6140} & 0.1340 \\
+Prevalence only & 0.2501 & 0.6958 & 0.2222 \\
+\hline
+\end{tabular}
+\end{table}

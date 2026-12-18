@@ -1,0 +1,19 @@
+model,fold,separation,train_hits,test_hits
+Physical geometry,1,False,4,0
+Physical geometry,2,True,2,2
+Physical geometry,3,False,4,0
+Physical geometry,4,False,4,0
+Physical geometry,5,False,4,0
+Physical geometry,6,True,2,2
+Projected width,1,False,4,0
+Projected width,2,False,2,2
+Projected width,3,False,4,0
+Projected width,4,False,4,0
+Projected width,5,False,4,0
+Projected width,6,False,2,2
+Geometry-aware,1,False,4,0
+Geometry-aware,2,True,2,2
+Geometry-aware,3,False,4,0
+Geometry-aware,4,False,4,0
+Geometry-aware,5,False,4,0
+Geometry-aware,6,False,2,2
